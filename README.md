@@ -1,0 +1,2 @@
+# SMART-ATTENDANCE-INTERNET-MANAGEMENT-SYSTEM-USING-REACT-AND-DJANGO
+The Student Recognition and Attendance Management System is a web-based application that uses face recognition to identify registered students and automatically record attendance with date and time. It provides student registration, recognition history, dashboard monitoring, and centralized records using React.js, Django, and a database.
